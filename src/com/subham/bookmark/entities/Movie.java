@@ -2,6 +2,8 @@ package com.subham.bookmark.entities;
 
 import java.util.Arrays;
 
+import com.subham.bookmark.constants.MovieGenre;
+
 public class Movie extends Bookmark {
 	private int releaseYear;
 	private String[] casts;
@@ -53,5 +55,13 @@ public class Movie extends Bookmark {
 	public String toString() {
 		return "Movie [id=" + getId() + ", releaseYear=" + releaseYear + ", casts=" + Arrays.toString(casts) + ", directors="
 				+ Arrays.toString(directors) + ", genre=" + genre + ", imdbRating=" + imdbRating + "]";
+	}
+
+	@Override
+	public boolean isKidFriendlyEligible() {
+		if (genre.equals(MovieGenre.HORROR) || genre.equals(MovieGenre.THRILLERS)) {
+			return false;
+		}
+		return true;
 	}
 }

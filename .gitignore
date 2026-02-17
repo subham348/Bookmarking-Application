@@ -1,0 +1,20 @@
+# Java compiled files
+*.class
+
+# Compiled output directory
+bin/
+
+# Maven
+target/
+
+# Gradle
+build/
+
+# IntelliJ
+.idea/
+out/
+
+# Eclipse
+.settings/
+.project
+.classpath
